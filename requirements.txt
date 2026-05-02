@@ -1,0 +1,21 @@
+# API
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+
+# RAG & LLM
+langchain==0.3.13
+langchain-community==0.3.13
+langchain-text-splitters>=0.3.3,<0.4
+langchain-openai==0.2.14
+langchain-chroma==0.1.4
+chromadb==0.5.23
+
+# Document loaders
+pypdf==5.1.0
+python-dotenv==1.0.1
+
+# Embeddings (escolha um: OpenAI no .env ou sentence-transformers)
+sentence-transformers==3.3.1
+
+# Utilitários
+pydantic==2.10.3
